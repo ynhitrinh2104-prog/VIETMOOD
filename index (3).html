@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dceefa">
+<title>VIETMOOD | 한·베 문화 맞춤형 기업 선물</title>
+<style>\n
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Nanum+Pen+Script&display=swap');
+
+:root {
+  --script-latin: 'Dancing Script', 'Segoe Script', cursive;
+  --script-korean: 'Nanum Pen Script', 'Malgun Gothic', cursive;
+}
+body {
+  font-family: var(--script-korean), var(--script-latin);
+  font-size: 18px;
+}
+.brand, .hero h1, .section-head h2, .feature h3, .panel h3,
+.story-card h3, .story-intro h3, .eyebrow, .pill, .btn,
+.navlinks a, footer strong {
+  font-family: var(--script-latin), var(--script-korean);
+}
+.brand { font-size: 29px; }
+.hero h1 { font-size: clamp(42px, 5.4vw, 64px); }
+.section-head h2 { font-size: 34px; }
+.feature h3, .panel h3, .story-card h3 { font-size: 22px; }
+.hero p, .feature p, .section-head p, .story-card p,
+.story-intro p, .contact-note, .field label {
+  font-size: 17px;
+}
+.field input, .field select, .field textarea, .result p, .result pre {
+  font-family: var(--script-korean), var(--script-latin);
+  font-size: 18px;
+}
+
+:root{--sky:#dceefa;--sky2:#eef7fc;--blue:#77afd2;--blue2:#477fa5;--ink:#29485e;--muted:#71899a;--line:#d9e9f3;--white:#fff;--cream:#fbfaf6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6fbfe;color:var(--ink);font-family:"Segoe Script","Brush Script MT","Apple Chancery","Lucida Handwriting",cursive,"Noto Sans KR",sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}input,select,textarea{font-family:"Noto Sans KR","Malgun Gothic",Arial,sans-serif}button{cursor:pointer;border:0}.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Segoe Script","Brush Script MT","Apple Chancery",cursive;font-size:25px;font-weight:900;font-style:italic;letter-spacing:1.5px;color:var(--blue2)}.navlinks{display:flex;gap:22px}.navlinks a{font-size:13px;color:var(--ink);text-decoration:none;font-weight:700}
+.hero{padding:58px 0 52px;background:linear-gradient(135deg,#e8f5fc,#d5eafa 55%,#f7fbfe)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.eyebrow{display:inline-block;padding:7px 13px;background:#fff;border:1px solid #d9eaf5;border-radius:30px;color:var(--blue2);font-size:11px;font-weight:800;letter-spacing:1.2px}.hero h1{font-family:"Segoe Script","Brush Script MT","Apple Chancery",cursive;font-size:clamp(36px,5vw,58px);font-style:italic;line-height:1.2;margin:17px 0;color:var(--ink);letter-spacing:-1px}.hero p{max-width:520px;color:#5e7b90;font-size:16px;margin:0 0 24px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border-radius:30px;padding:12px 19px;font-weight:800;font-size:13px}.btn-primary{background:var(--blue2);color:#fff;box-shadow:0 7px 18px #477fa52c}.btn-light{background:#fff;color:var(--blue2);border:1px solid var(--line)}.hero-art{min-height:285px;border-radius:28px;background:linear-gradient(145deg,#f8fcff,#c4e1f3);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 18px 42px #7ba9c51c}.gift{font-size:108px;filter:drop-shadow(0 12px 12px #557e9430)}.art-note{position:absolute;bottom:18px;right:18px;background:#ffffffdc;border-radius:14px;padding:10px 13px;font-size:11px;color:var(--blue2);font-weight:800}
+section{padding:58px 0}.section-head{text-align:center;margin:0 auto 30px;max-width:620px}.section-head .kicker{font-size:11px;letter-spacing:1.5px;color:var(--blue2);font-weight:900}.section-head h2{font-family:"Segoe Script","Brush Script MT","Apple Chancery",cursive;font-size:29px;font-style:italic;margin:7px 0;color:var(--ink)}.section-head p{font-size:14px;color:var(--muted);margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 8px 22px #7ba9c50c}.feature .ico{width:48px;height:48px;border-radius:15px;background:var(--sky2);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.feature h3{font-size:16px;margin:0 0 7px}.feature p{font-size:13px;color:var(--muted);margin:0}
+.soft{background:#edf7fc}.panel{max-width:740px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:23px;padding:25px;box-shadow:0 12px 30px #7ba9c512}.panel h3{margin:0 0 4px;font-size:19px}.sub{font-size:13px;color:var(--muted);margin:0 0 17px}.field{margin:15px 0}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.field select,.field input,.field textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:#fbfdff;color:var(--ink);outline-color:var(--blue)}.field textarea{resize:vertical}.full{width:100%;margin-top:7px}.result{display:none;margin-top:18px;padding:18px;border-radius:16px;background:#edf7fc;border:1px solid #cfe4f1}.result h4{margin:0 0 9px;color:var(--blue2)}.result p{font-size:13px;margin:6px 0}.result-card{background:#fff;border-radius:13px;padding:14px;margin:10px 0}.price{font-weight:900;color:var(--blue2)}
+.story-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:stretch}.story-intro{border-radius:22px;background:linear-gradient(145deg,#dceefa,#f3f9fd);padding:27px}.story-intro .big{font-size:48px}.story-intro h3{font-size:21px;margin:8px 0}.story-intro p{font-size:13px;color:#648095}.story-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 8px 22px #7ba9c50c}.story-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:10px;font-weight:900;color:var(--blue2);background:var(--sky2);padding:6px 10px;border-radius:20px}.story-card h3{margin:18px 0 8px}.story-card p{font-size:14px;color:#627d90}.toggle{display:flex;gap:7px;margin-top:16px}.toggle button{padding:8px 14px;border-radius:20px;background:#f1f7fb;color:var(--blue2);font-size:12px;font-weight:800}.toggle button.active{background:var(--blue2);color:#fff}
+.contact-note{font-size:12px;color:var(--muted);margin-top:12px}.success{color:#287b62;font-weight:800}
+footer{padding:28px 0;background:#dceefa;text-align:center;color:#648095;font-size:12px}footer strong{display:block;color:var(--blue2);font-size:20px;letter-spacing:2px;margin-bottom:5px}
+@media(max-width:720px){.wrap{padding:0 17px}.nav{height:60px}.navlinks{display:none}.hero{padding:38px 0 34px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero h1{font-size:39px}.hero p{font-size:14px}.hero-art{min-height:205px}.gift{font-size:82px}section{padding:43px 0}.section-head h2{font-size:25px}.feature-grid{grid-template-columns:1fr;gap:11px}.feature{display:flex;gap:14px;align-items:flex-start;padding:17px}.feature .ico{flex:0 0 45px;margin:0}.panel{padding:19px}.story-wrap{grid-template-columns:1fr;gap:12px}.story-intro{padding:20px}.story-card{padding:20px}.btn{padding:12px 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">VIETMOOD</div><nav class="navlinks"><a href="#service">서비스 소개</a><a href="#recommend">선물 추천</a><a href="#story">스토리 카드</a><a href="#custom">기업 맞춤 제작</a></nav><a class="btn btn-primary" href="#recommend" style="text-decoration:none;padding:9px 15px">선물 찾기</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">KOREA × VIETNAM · CORPORATE GIFT</span><h1>Give a Gift.<br>Share a Culture.</h1><p>한국과 베트남을 잇는 특별한 문화 선물.<br>양국의 전통과 이야기를 담아 비즈니스 파트너에게 마음을 전하세요.</p><div class="actions"><button class="btn btn-primary" onclick="document.querySelector('#recommend').scrollIntoView({behavior:'smooth'})">맞춤 선물 추천받기 →</button><button class="btn btn-light" onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">스토리 카드 보기</button></div></div>
+<div class="hero-art"><div class="gift">🎁</div><div class="art-note">한국과 베트남의 문화를 담은 선물</div></div>
+</div></section>
+<section id="service"><div class="wrap"><div class="section-head"><div class="kicker">WHAT WE OFFER</div><h2>문화가 담긴 기업 선물, VIETMOOD</h2><p>AI 추천부터 문화 스토리, 기업별 맞춤 제작까지 한 번에</p></div>
+<div class="feature-grid">
+<article class="feature"><div class="ico">🤖</div><div><h3>AI 맞춤형 선물 추천</h3><p>선물 목적, 예산, 수령 국가와 대상에 맞춰 적합한 선물 구성을 제안합니다.</p></div></article>
+<article class="feature"><div class="ico">💌</div><div><h3>한·베 문화 Story Card</h3><p>상품에 담긴 전통과 문화적 의미를 한국어와 베트남어로 소개합니다.</p></div></article>
+<article class="feature"><div class="ico">🎀</div><div><h3>기업 맞춤형 선물 제작</h3><p>기업의 요청에 따라 수량, 예산, 로고와 전달 메시지를 반영합니다.</p></div></article>
+</div></div></section>
+<section class="soft" id="recommend"><div class="wrap"><div class="section-head"><div class="kicker">AI GIFT MATCHING</div><h2>우리 기업에 맞는 선물 찾기</h2><p>몇 가지 항목을 선택하면 샘플 데이터로 맞춤 구성을 추천합니다.</p></div>
+<div class="panel"><h3>🎁 맞춤형 선물 추천</h3><p class="sub">아래 정보를 선택해 주세요.</p>
+<div class="field"><label for="country">선물을 전달할 파트너 국가</label><select id="country"><option value="베트남">베트남 파트너</option><option value="한국">한국 파트너</option><option value="양국">한국·베트남 양국 파트너</option></select></div>
+<div class="field"><label for="purpose">선물 목적</label><select id="purpose"><option>비즈니스 파트너 감사 선물</option><option>기업 행사 및 기념품</option><option>신규 협력 및 환영 선물</option><option>문화 교류 프로그램</option></select></div>
+<div class="field"><label for="budget">1인당 예산</label><select id="budget"><option value="20000">20,000원 이하</option><option value="30000" selected>20,000~30,000원</option><option value="50000">30,000~50,000원</option><option value="70000">50,000원 이상</option></select></div>
+<div class="field"><label for="quantity">예상 수량</label><select id="quantity"><option>10~30개</option><option>30~50개</option><option>50~100개</option><option>100개 이상</option></select></div>
+<button class="btn btn-primary full" onclick="recommend()">✨ 맞춤 선물 추천받기</button>
+<div class="result" id="recommendResult" aria-live="polite"></div></div></div></section>
+<section id="story"><div class="wrap"><div class="section-head"><div class="kicker">BILINGUAL STORY CARD</div><h2>선물에 문화의 이야기를 더하다</h2><p>스토리 카드는 선물의 의미를 파트너의 언어로 전달합니다.</p></div>
+<div class="story-wrap"><div class="story-intro"><div class="big">🌏</div><h3>하나의 선물,<br>두 나라의 이야기</h3><p>한국과 베트남의 전통문화와 제품의 의미를 확인하고, 받는 사람이 이해하기 쉬운 한국어·베트남어 카드로 전달합니다.</p></div>
+<div class="story-card"><div class="story-top"><span class="pill">VIETMOOD STORY CARD</span><span style="font-size:23px">✦</span></div><div id="storyKo"><h3>베트남의 전통을 담은 선물</h3><p>베트남의 전통적인 소재와 생활문화에서 영감을 받은 기념품입니다. 이 작은 선물에 담긴 이야기가 한국과 베트남 파트너 사이에 따뜻한 대화와 새로운 인연을 이어 주기를 바랍니다.</p><b>문화를 담아, 마음을 잇습니다.</b></div><div id="storyVi" hidden><h3>Món quà mang nét văn hóa Việt Nam</h3><p>Món quà lưu niệm lấy cảm hứng từ chất liệu truyền thống và đời sống văn hóa Việt Nam. Hy vọng câu chuyện nhỏ này sẽ mở ra những cuộc trò chuyện ấm áp và kết nối mới giữa các đối tác Hàn Quốc và Việt Nam.</p><b>Gửi trao văn hóa, kết nối tâm tình.</b></div><div class="toggle"><button id="koBtn" class="active" onclick="showStory('ko')">한국어</button><button id="viBtn" onclick="showStory('vi')">Tiếng Việt</button></div><p class="contact-note">※ 데모용 예시 문구이며, 실제 상품별 문화 정보는 검수 후 확정합니다.</p></div></div></div></section>
+<section class="soft" id="custom"><div class="wrap"><div class="section-head"><div class="kicker">CORPORATE CUSTOMIZATION</div><h2>기업 맞춤형 선물 제작 문의</h2><p>기업 정보와 원하는 구성을 입력하면 문의 내용을 미리 만들 수 있습니다.</p></div>
+<div class="panel"><h3>🏢 기업 맞춤 제작 요청</h3><p class="sub">로그인 없이 샘플 문의서를 생성할 수 있습니다.</p>
+<div class="field"><label for="company">기업명</label><input id="company" placeholder="예: VIETMOOD 파트너사"></div>
+<div class="field"><label for="person">담당자명</label><input id="person" placeholder="담당자 이름"></div>
+<div class="field"><label for="kind">희망 선물 구성</label><select id="kind"><option>한·베 전통문화 기념품 가방 세트</option><option>기업 맞춤형 선물 패키지</option><option>스토리 카드 중심 기념품</option><option>상담 후 구성 희망</option></select></div>
+<div class="field"><label for="amount">예상 수량</label><input id="amount" placeholder="예: 50개"></div>
+<div class="field"><label for="request">추가 요청 사항</label><textarea id="request" rows="3" placeholder="예산, 로고, 전달 메시지, 희망 일정 등을 입력해 주세요."></textarea></div>
+<button class="btn btn-primary full" onclick="createInquiry()">문의 내용 만들기</button><div class="result" id="inquiryResult" aria-live="polite"></div>
+<p class="contact-note">※ 이 데모는 문의 내용을 화면에 생성·복사하며 실제 서버로 전송하지 않습니다.</p></div></div></section>
+</main>
+<footer><div class="wrap"><strong>VIETMOOD</strong>Give a Gift. Share a Culture.<br>AI 기반 한·베 문화 맞춤형 기업 선물 서비스 · MVP Demo</div></footer>
+<script>
+function recommend(){
+ const country=document.getElementById('country').value,purpose=document.getElementById('purpose').value,budget=Number(document.getElementById('budget').value),quantity=document.getElementById('quantity').value;
+ let name,desc,price;
+ if(budget<=20000){name='한·베 문화 스토리 카드 기프트';desc='양국의 문화 이야기를 담은 카드와 소형 기념품 구성';price='15,000~20,000원'}
+ else if(budget<=30000){name='VIETMOOD 문화 기념품 가방 세트';desc='전통문화 요소를 반영한 기념품 가방과 한·베 스토리 카드';price='20,000~30,000원'}
+ else{name='프리미엄 한·베 기업 선물 패키지';desc='맞춤형 기념품, 스토리 카드와 기업 메시지를 포함한 구성';price='30,000원 이상'}
+ const el=document.getElementById('recommendResult');
+ el.innerHTML=`<h4>✨ VIETMOOD 추천 구성</h4><div class="result-card"><div style="font-size:30px">🎁</div><b>${name}</b><p>${desc}</p><p class="price">예상 1인당 예산: ${price}</p></div><p><b>파트너 국가:</b> ${country}</p><p><b>선물 목적:</b> ${purpose}</p><p><b>예상 수량:</b> ${quantity}</p><p style="margin-top:10px;color:#71899a">※ 샘플 규칙 기반의 MVP 추천입니다. 실제 AI 연동 및 공급가 검토 전 참고용입니다.</p>`;
+ el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function showStory(lang){
+ const ko=lang==='ko';document.getElementById('storyKo').hidden=!ko;document.getElementById('storyVi').hidden=ko;
+ document.getElementById('koBtn').classList.toggle('active',ko);document.getElementById('viBtn').classList.toggle('active',!ko);
+}
+function createInquiry(){
+ const company=document.getElementById('company').value.trim(),person=document.getElementById('person').value.trim();
+ if(!company||!person){alert('기업명과 담당자명을 입력해 주세요.');return}
+ const data={company,person,kind:document.getElementById('kind').value,amount:document.getElementById('amount').value||'미정',request:document.getElementById('request').value||'없음'};
+ const content=`[VIETMOOD 기업 맞춤형 선물 제작 문의]\n기업명: ${data.company}\n담당자: ${data.person}\n희망 구성: ${data.kind}\n예상 수량: ${data.amount}\n추가 요청: ${data.request}`;
+ const el=document.getElementById('inquiryResult');el.innerHTML='<h4>문의서가 준비되었습니다.</h4><pre id="inquiryText" style="white-space:pre-wrap;font:13px/1.7 Arial;color:#29485e"></pre><button class="btn btn-primary" onclick="copyInquiry()">문의 내용 복사하기</button>';document.getElementById('inquiryText').textContent=content;el.style.display='block';window.vietmoodInquiry=content;
+}
+function copyInquiry(){
+ const text=window.vietmoodInquiry;if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(()=>alert('문의 내용이 복사되었습니다.')).catch(()=>fallbackCopy(text))}else fallbackCopy(text)
+}
+function fallbackCopy(text){const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();try{document.execCommand('copy');alert('문의 내용이 복사되었습니다.')}catch(e){alert('복사에 실패했습니다. 내용을 직접 선택해 주세요.')}area.remove()}
+</script>
+</body>
+</html>
